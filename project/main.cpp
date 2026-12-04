@@ -21,13 +21,13 @@
 #include <cmath>
 #include <cstdint>
 
-#include "engine/math/affine.h"
-#include "engine/3d/DebugCamera.h"
-#include "engine/io/Input.h"
-#include "engine/base/WinApp.h"
-#include "engine/base/DirectXCommon.h"
-#include "engine/base/Logger.h"
-#include "engine/base/D3DResourceLeakChecker.h"
+#include "math/affine.h"
+#include "3d/DebugCamera.h"
+#include "io/Input.h"
+#include "base/WinApp.h"
+#include "base/DirectXCommon.h"
+#include "base/Logger.h"
+#include "base/D3DResourceLeakChecker.h"
 
 
 #ifdef USE_IMGUI
