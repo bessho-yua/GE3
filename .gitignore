@@ -16,6 +16,7 @@
 # Mono auto generated filesmono_crash.*
 
 # Build results
+generated/
 #[Dd]ebug/
 [Dd]ebugPublic/
 #[Rr]elease/
@@ -360,4 +361,4 @@ DirectXGame/imgui.ini
 Dumps/
 imgui.ini
 *.obj
-!/resources/**/*.obj
+!/project/resources/**/*.obj
