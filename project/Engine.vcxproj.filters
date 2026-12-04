@@ -126,6 +126,14 @@
     <None Include="resources\teapot.mtl">
       <Filter>リソース ファイル</Filter>
     </None>
+    <None Include="resources\axis.obj" />
+    <None Include="resources\bunny.obj" />
+    <None Include="resources\fence\fence.obj" />
+    <None Include="resources\multiMaterial.obj" />
+    <None Include="resources\multiMesh.obj" />
+    <None Include="resources\plane\plane.obj" />
+    <None Include="resources\suzanne.obj" />
+    <None Include="resources\teapot.obj" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="externals\imgui\imgui.cpp">
@@ -148,33 +156,6 @@
     </ClCompile>
     <ClCompile Include="externals\imgui\imgui_widgets.cpp">
       <Filter>imgui</Filter>
-    </ClCompile>
-    <ClCompile Include="engine\math\affine.cpp">
-      <Filter>ソース ファイル\engine\math</Filter>
-    </ClCompile>
-    <ClCompile Include="engine\3d\DebugCamera.cpp">
-      <Filter>ソース ファイル\engine\3d</Filter>
-    </ClCompile>
-    <ClCompile Include="engine\io\Input.cpp">
-      <Filter>ソース ファイル\engine\io</Filter>
-    </ClCompile>
-    <ClCompile Include="engine\main.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="engine\base\D3DResourceLeakChecker.cpp">
-      <Filter>ソース ファイル\engine\base</Filter>
-    </ClCompile>
-    <ClCompile Include="engine\base\DirectXCommon.cpp">
-      <Filter>ソース ファイル\engine\base</Filter>
-    </ClCompile>
-    <ClCompile Include="engine\base\Logger.cpp">
-      <Filter>ソース ファイル\engine\base</Filter>
-    </ClCompile>
-    <ClCompile Include="engine\base\StringUtility.cpp">
-      <Filter>ソース ファイル\engine\base</Filter>
-    </ClCompile>
-    <ClCompile Include="engine\base\WinApp.cpp">
-      <Filter>ソース ファイル\engine\base</Filter>
     </ClCompile>
     <ClCompile Include="io\Input.cpp">
       <Filter>ソース ファイル</Filter>
@@ -229,30 +210,6 @@
     <ClInclude Include="externals\imgui\imstb_truetype.h">
       <Filter>imgui</Filter>
     </ClInclude>
-    <ClInclude Include="engine\math\affine.h">
-      <Filter>ヘッダー ファイル\engine\math</Filter>
-    </ClInclude>
-    <ClInclude Include="engine\io\Input.h">
-      <Filter>ヘッダー ファイル\engine\io</Filter>
-    </ClInclude>
-    <ClInclude Include="engine\3d\DebugCamera.h">
-      <Filter>ヘッダー ファイル\engine\3d</Filter>
-    </ClInclude>
-    <ClInclude Include="engine\base\D3DResourceLeakChecker.h">
-      <Filter>ヘッダー ファイル\engine\base</Filter>
-    </ClInclude>
-    <ClInclude Include="engine\base\DirectXCommon.h">
-      <Filter>ヘッダー ファイル\engine\base</Filter>
-    </ClInclude>
-    <ClInclude Include="engine\base\Logger.h">
-      <Filter>ヘッダー ファイル\engine\base</Filter>
-    </ClInclude>
-    <ClInclude Include="engine\base\StringUtility.h">
-      <Filter>ヘッダー ファイル\engine\base</Filter>
-    </ClInclude>
-    <ClInclude Include="engine\base\WinApp.h">
-      <Filter>ヘッダー ファイル\engine\base</Filter>
-    </ClInclude>
     <ClInclude Include="io\Input.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
@@ -282,32 +239,6 @@
     <Text Include="externals\imgui\LICENSE.txt">
       <Filter>imgui</Filter>
     </Text>
-  </ItemGroup>
-  <ItemGroup>
-    <Object Include="resources\axis.obj">
-      <Filter>リソース ファイル</Filter>
-    </Object>
-    <Object Include="resources\bunny.obj">
-      <Filter>リソース ファイル</Filter>
-    </Object>
-    <Object Include="resources\fence\fence.obj">
-      <Filter>リソース ファイル</Filter>
-    </Object>
-    <Object Include="resources\multiMaterial.obj">
-      <Filter>リソース ファイル</Filter>
-    </Object>
-    <Object Include="resources\multiMesh.obj">
-      <Filter>リソース ファイル</Filter>
-    </Object>
-    <Object Include="resources\plane\plane.obj">
-      <Filter>リソース ファイル</Filter>
-    </Object>
-    <Object Include="resources\suzanne.obj">
-      <Filter>リソース ファイル</Filter>
-    </Object>
-    <Object Include="resources\teapot.obj">
-      <Filter>リソース ファイル</Filter>
-    </Object>
   </ItemGroup>
   <ItemGroup>
     <Image Include="resources\fence\fence.png">
